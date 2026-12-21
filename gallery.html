@@ -13,7 +13,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gallery | Seattle Companion Keiki</title>
-  <meta name="description" content="Photos of Seattle companion Keiki: playful kitchen portraits, black lingerie, and white lingerie outdoors." />
+  <meta name="description" content="In a different light: recent portraits and photographs from Keiki’s archive." />
   
 <link rel="canonical" href="https://discoverkeiki.com/gallery.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -22,64 +22,24 @@
   <link rel="stylesheet" href="style.css" />
 
   <style>
-    .gallery-page-intro {
-      padding: 170px 48px 40px;
-    }
-
-    .gallery-page-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 36px;
-      padding: 0 48px 100px;
-      align-items: start;
-    }
-
-    .gallery-item {
-      background: rgba(255,255,255,0.32);
-      align-self: start;
-    }
-
-    .gallery-item img {
-      width: 100%;
-      height: auto;
-      display: block;
-    }
-
-    .gallery-caption-wrap {
-      padding: 18px 6px 0;
-    }
-
-    .gallery-kicker {
-      font-family: 'Jost', sans-serif;
-      font-size: 0.58rem;
-      letter-spacing: 0.28em;
-      text-transform: uppercase;
-      color: var(--gold);
-      margin-bottom: 8px;
-    }
-
-    .gallery-caption {
-      font-size: 1rem;
-      line-height: 1.7;
-      color: var(--muted);
-      max-width: 92%;
-    }
-
-    .gallery-closing {
-      padding-top: 40px;
-      border-top: 1px solid var(--border);
-    }
-
-    @media (max-width: 900px) {
-      .gallery-page-intro {
-        padding: 150px 24px 32px;
-      }
-
-      .gallery-page-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-        padding: 0 24px 64px;
-      }
+    .gallery-story { max-width: 1260px; margin: 0 auto; }
+    .story-intro { padding: 160px 48px 56px; text-align: center; }
+    .story-intro .section-body { margin: 0 auto; }
+    .story-nav { display: flex; flex-wrap: wrap; justify-content: center; gap: 18px; margin-top: 26px; }
+    .story-nav a { color: var(--ink, #30251e); text-underline-offset: 5px; }
+    .story-chapter { padding: 36px 48px 48px; border-top: 1px solid var(--border, #dacfc0); scroll-margin-top: 110px; }
+    .story-heading { max-width: 650px; margin-bottom: 24px; }
+    .story-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 16px; }
+    .gallery-frame { margin: 0; min-width: 0; }
+    .gallery-frame a { display: block; }
+    .gallery-frame img { display: block; width: 100%; height: auto; }
+    .gallery-lead { grid-column: 1 / -1; }
+    .story-closing { border-top: 1px solid var(--border, #dacfc0); }
+    @media (max-width: 700px) {
+      .story-intro { padding: 135px 20px 40px; }
+      .story-chapter { padding: 30px 14px 40px; }
+      .story-heading { padding: 0 6px; }
+      .story-grid { gap: 8px; }
     }
   </style>
   <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&amp;family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&amp;family=Jost:wght@400;500&amp;display=swap" rel="stylesheet" />
@@ -125,117 +85,123 @@
     </ul>
   </nav>
 
-  <section class="gallery-page-intro reveal">
-    <div class="section-label">Gallery</div>
-    <h1 class="section-title">A few sides of me.</h1>
-    <p class="section-body">A little playful, a little dressed up, and occasionally pretending I wasn’t just thinking about a software bug. Pick a favorite. I won’t make you explain yourself.</p>
-  </section>
+  <main class="gallery-story">
+    <section class="story-intro">
+      <div class="section-label">Keiki · A photo journal</div>
+      <h1 class="section-title">In a different light.</h1>
+      <p class="section-body">It starts in the kitchen and ends somewhere after dark. Pull up a chair. I’ll show you a few pages from the album.</p>
+      <div class="story-nav" role="navigation" aria-label="Gallery chapters"><a href="#recent">The recent series</a><a href="#archive">From the archives</a></div>
+    </section>
 
-  <section class="gallery-page-grid">
-<article class="gallery-item reveal"><img src="images/keiki-coffee.jpg" alt="Keiki — coffee portrait" loading="lazy" width="1333" height="2000" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · Coffee</p></div></article>
-<article class="gallery-item reveal"><img src="images/keiki-playful.jpg" alt="Keiki — playful portrait" loading="lazy" width="1333" height="2000" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · Playful</p></div></article>
-<article class="gallery-item reveal"><img src="images/keiki-white.jpg" alt="Keiki — white portrait" loading="lazy" width="1333" height="2000" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · White</p></div></article>
-<article class="gallery-item reveal"><img src="images/keiki-bed.jpg" alt="Keiki — bed portrait" loading="lazy" width="1600" height="1067" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · Bed</p></div></article>
-<article class="gallery-item reveal"><img src="images/keiki-kitchen.jpg" alt="Keiki — kitchen portrait" loading="lazy" width="1600" height="1067" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · Kitchen</p></div></article>
-<article class="gallery-item reveal"><img src="images/keiki-bamboo.jpg" alt="Keiki — bamboo portrait" loading="lazy" width="1333" height="2000" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · Bamboo</p></div></article>
-<article class="gallery-item reveal"><img src="images/keiki-outdoor.jpg" alt="Keiki — outdoor portrait" loading="lazy" width="1333" height="2000" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · Outdoor</p></div></article>
-<article class="gallery-item reveal"><img src="images/keiki-black.jpg" alt="Keiki — black portrait" loading="lazy" width="1333" height="2000" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · Black</p></div></article>
-<article class="gallery-item reveal"><img src="images/keiki-mirror.jpg" alt="Keiki — mirror portrait" loading="lazy" width="1333" height="2000" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · Mirror</p></div></article>
-<article class="gallery-item reveal"><img src="images/keiki-portrait.jpg" alt="Keiki — portrait portrait" loading="lazy" width="1333" height="2000" /><div class="gallery-caption-wrap"><p class="gallery-caption">Keiki · Portrait</p></div></article>
-
-
-    <article class="gallery-item reveal">
-      <img src="950A5367-6C21-41B2-B67C-91682C7D4CEF.png" alt="Keiki Seattle companion portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">Quiet trouble</div>
-        <p class="gallery-caption">Good company, pictured.</p>
+    <section class="story-chapter" id="recent" aria-labelledby="chapter-title-1">
+      <header class="story-heading">
+        <div class="section-label">Recent · Chapter 01</div>
+        <h2 class="section-title" id="chapter-title-1">A little red</h2>
+        <p class="section-body">The evening starts in the kitchen. Somehow, it always does.</p>
+      </header>
+      <div class="story-grid">
+        <figure class="gallery-frame gallery-lead"><a href="Keiki-recent-02.jpg" aria-label="Open full photo: Keiki smiling at a kitchen counter"><img src="Keiki-recent-02.jpg" alt="Keiki smiling at a kitchen counter" fetchpriority="high" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="Keiki-recent-01.jpg" aria-label="Open full photo: Keiki leaning on a kitchen counter in red"><img src="Keiki-recent-01.jpg" alt="Keiki leaning on a kitchen counter in red" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="Keiki-recent-03.jpg" aria-label="Open full photo: Keiki resting her head on one hand at the counter"><img src="Keiki-recent-03.jpg" alt="Keiki resting her head on one hand at the counter" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="Keiki-recent-04.jpg" aria-label="Open full photo: Detail from the red set"><img src="Keiki-recent-04.jpg" alt="Detail from the red set" loading="lazy" decoding="async"></a></figure>
       </div>
-    </article>
+    </section>
 
-    <article class="gallery-item reveal">
-      <img src="IMG_3700.jpeg" alt="Keiki portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">Soft focus</div>
-        <p class="gallery-caption">I have been known to make an impression.</p>
+    <section class="story-chapter" id="chapter-2" aria-labelledby="chapter-title-2">
+      <header class="story-heading">
+        <div class="section-label">Recent · Chapter 02</div>
+        <h2 class="section-title" id="chapter-title-2">The softer light</h2>
+        <p class="section-body">A change into ivory, a quieter room, and a few frames that feel like stills from a film.</p>
+      </header>
+      <div class="story-grid">
+        <figure class="gallery-frame"><a href="Keiki-recent-07.jpg" aria-label="Open full photo: Keiki beside a mirror in the ivory set"><img src="Keiki-recent-07.jpg" alt="Keiki beside a mirror in the ivory set" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="Keiki-recent-08.jpg" aria-label="Open full photo: Side profile from the ivory set"><img src="Keiki-recent-08.jpg" alt="Side profile from the ivory set" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="Keiki-recent-05.jpg" aria-label="Open full photo: Keiki looking back in the ivory set"><img src="Keiki-recent-05.jpg" alt="Keiki looking back in the ivory set" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="Keiki-recent-06.jpg" aria-label="Open full photo: Reclining portrait in ivory"><img src="Keiki-recent-06.jpg" alt="Reclining portrait in ivory" loading="lazy" decoding="async"></a></figure>
       </div>
-    </article>
+    </section>
 
-    <article class="gallery-item reveal">
-      <img src="IMG_3701.jpeg" alt="Keiki portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">Good manners</div>
-        <p class="gallery-caption">Yes, I clean up nicely.</p>
+    <section class="story-chapter" id="chapter-3" aria-labelledby="chapter-title-3">
+      <header class="story-heading">
+        <div class="section-label">Recent · Chapter 03</div>
+        <h2 class="section-title" id="chapter-title-3">After the lights go low</h2>
+        <p class="section-body">Two frames in black to close the new series.</p>
+      </header>
+      <div class="story-grid">
+        <figure class="gallery-frame"><a href="Keiki-recent-10.jpg" aria-label="Open full photo: Keiki reclining in a soft-lit portrait"><img src="Keiki-recent-10.jpg" alt="Keiki reclining in a soft-lit portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="Keiki-recent-09.jpg" aria-label="Open full photo: Mirror portrait in black"><img src="Keiki-recent-09.jpg" alt="Mirror portrait in black" loading="lazy" decoding="async"></a></figure>
       </div>
-    </article>
+    </section>
 
-    <article class="gallery-item reveal">
-      <img src="IMG_3702.jpeg" alt="Keiki portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">After hours</div>
-        <p class="gallery-caption">A reservation is a strong opening argument.</p>
+    <section class="story-chapter" id="archive" aria-labelledby="chapter-title-4">
+      <header class="story-heading">
+        <div class="section-label">Archive · Chapter 04</div>
+        <h2 class="section-title" id="chapter-title-4">The familiar things</h2>
+        <p class="section-body">Coffee, a kitchen, and the kind of smile that usually means there’s more to the story.</p>
+      </header>
+      <div class="story-grid">
+        <figure class="gallery-frame"><a href="images/keiki-coffee.jpg" aria-label="Open full photo: Keiki — coffee portrait"><img src="images/keiki-coffee.jpg" alt="Keiki — coffee portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="images/keiki-playful.jpg" aria-label="Open full photo: Keiki — playful portrait"><img src="images/keiki-playful.jpg" alt="Keiki — playful portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="images/keiki-kitchen.jpg" aria-label="Open full photo: Keiki — kitchen portrait"><img src="images/keiki-kitchen.jpg" alt="Keiki — kitchen portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="images/keiki-mirror.jpg" aria-label="Open full photo: Keiki — mirror portrait"><img src="images/keiki-mirror.jpg" alt="Keiki — mirror portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="images/keiki-portrait.jpg" aria-label="Open full photo: Keiki — portrait portrait"><img src="images/keiki-portrait.jpg" alt="Keiki — portrait portrait" loading="lazy" decoding="async"></a></figure>
       </div>
-    </article>
+    </section>
 
-    <article class="gallery-item reveal">
-      <img src="IMG_3704.jpeg" alt="Keiki portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">Petite menace</div>
-        <p class="gallery-caption">Petite. Plenty to say.</p>
+    <section class="story-chapter" id="chapter-5" aria-labelledby="chapter-title-5">
+      <header class="story-heading">
+        <div class="section-label">Archive · Chapter 05</div>
+        <h2 class="section-title" id="chapter-title-5">Out in the light</h2>
+        <p class="section-body">A few reasons to step outside and take the long way back.</p>
+      </header>
+      <div class="story-grid">
+        <figure class="gallery-frame"><a href="images/keiki-bamboo.jpg" aria-label="Open full photo: Keiki — bamboo portrait"><img src="images/keiki-bamboo.jpg" alt="Keiki — bamboo portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="images/keiki-outdoor.jpg" aria-label="Open full photo: Keiki — outdoor portrait"><img src="images/keiki-outdoor.jpg" alt="Keiki — outdoor portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="7509B051-1629-421C-9107-34E724E2E1CF.png" aria-label="Open full photo: Keiki portrait"><img src="7509B051-1629-421C-9107-34E724E2E1CF.png" alt="Keiki portrait" loading="lazy" decoding="async"></a></figure>
       </div>
-    </article>
+    </section>
 
-    <article class="gallery-item reveal">
-      <img src="IMG_3705.jpeg" alt="Keiki portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">Slow burn</div>
-        <p class="gallery-caption">Taking a brief break from my projects.</p>
+    <section class="story-chapter" id="chapter-6" aria-labelledby="chapter-title-6">
+      <header class="story-heading">
+        <div class="section-label">Archive · Chapter 06</div>
+        <h2 class="section-title" id="chapter-title-6">An excuse to dress up</h2>
+        <p class="section-body">Half the pleasure of going out is deciding what to wear.</p>
+      </header>
+      <div class="story-grid">
+        <figure class="gallery-frame"><a href="950A5367-6C21-41B2-B67C-91682C7D4CEF.png" aria-label="Open full photo: Keiki Seattle companion portrait"><img src="950A5367-6C21-41B2-B67C-91682C7D4CEF.png" alt="Keiki Seattle companion portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="IMG_3700.jpeg" aria-label="Open full photo: Keiki portrait"><img src="IMG_3700.jpeg" alt="Keiki portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="IMG_3701.jpeg" aria-label="Open full photo: Keiki portrait"><img src="IMG_3701.jpeg" alt="Keiki portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="IMG_3702.jpeg" aria-label="Open full photo: Keiki portrait"><img src="IMG_3702.jpeg" alt="Keiki portrait" loading="lazy" decoding="async"></a></figure>
       </div>
-    </article>
+    </section>
 
-    <article class="gallery-item reveal">
-      <img src="IMG_3706.jpeg" alt="Keiki portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">Good taste</div>
-        <p class="gallery-caption">The softer side.</p>
+    <section class="story-chapter" id="chapter-7" aria-labelledby="chapter-title-7">
+      <header class="story-heading">
+        <div class="section-label">Archive · Chapter 07</div>
+        <h2 class="section-title" id="chapter-title-7">A quieter mood</h2>
+        <p class="section-body">The frames I’d leave at the back of the album for you to find.</p>
+      </header>
+      <div class="story-grid">
+        <figure class="gallery-frame"><a href="images/keiki-white.jpg" aria-label="Open full photo: Keiki — white portrait"><img src="images/keiki-white.jpg" alt="Keiki — white portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="images/keiki-bed.jpg" aria-label="Open full photo: Keiki — bed portrait"><img src="images/keiki-bed.jpg" alt="Keiki — bed portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="images/keiki-black.jpg" aria-label="Open full photo: Keiki — black portrait"><img src="images/keiki-black.jpg" alt="Keiki — black portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="IMG_3704.jpeg" aria-label="Open full photo: Keiki portrait"><img src="IMG_3704.jpeg" alt="Keiki portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="IMG_3705.jpeg" aria-label="Open full photo: Keiki portrait"><img src="IMG_3705.jpeg" alt="Keiki portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="IMG_3706.jpeg" aria-label="Open full photo: Keiki portrait"><img src="IMG_3706.jpeg" alt="Keiki portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="IMG_3698.jpeg" aria-label="Open full photo: Keiki portrait"><img src="IMG_3698.jpeg" alt="Keiki portrait" loading="lazy" decoding="async"></a></figure>
+        <figure class="gallery-frame"><a href="IMG_8213.jpeg" aria-label="Open full photo: Keiki portrait"><img src="IMG_8213.jpeg" alt="Keiki portrait" loading="lazy" decoding="async"></a></figure>
       </div>
-    </article>
+    </section>
 
-    <article class="gallery-item reveal">
-      <img src="7509B051-1629-421C-9107-34E724E2E1CF.png" alt="Keiki portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">Golden hour</div>
-        <p class="gallery-caption">A little trouble. Excellent manners.</p>
+    <section class="connect-section story-closing">
+      <div class="section-label">Time together</div>
+      <h2 class="section-title">What would you plan for us?</h2>
+      <p class="section-body" style="margin:0 auto 28px;text-align:center;">A dinner that runs long, a garden worth a detour, or somewhere you’ve been wanting to show me.</p>
+      <div class="hero-actions" style="justify-content:center;">
+        <a href="experience.html" class="btn-primary">See What We Could Plan</a>
       </div>
-    </article>
-
-    <article class="gallery-item reveal">
-      <img src="IMG_3698.jpeg" alt="Keiki portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">Side effect</div>
-        <p class="gallery-caption">Probably thinking of a joke.</p>
-      </div>
-    </article>
-
-    <article class="gallery-item reveal">
-      <img src="IMG_8213.jpeg" alt="Keiki portrait" />
-      <div class="gallery-caption-wrap">
-        <div class="gallery-kicker">Client favorite</div>
-        <p class="gallery-caption">An expression with several possible meanings.</p>
-      </div>
-    </article>
-
-  </section>
-
-  <section class="connect-section reveal gallery-closing">
-    <div class="section-label">Continue</div>
-    <h2 class="section-title">See more, or say hello.</h2>
-    <p class="section-body" style="margin: 0 auto 28px; text-align:center;">Seen enough to say hello? Tell me what you have in mind.</p>
-
-    <div class="hero-actions" style="justify-content:center;">
-      <a href="contact.html" class="btn-primary">Begin Inquiry</a>
-      <a href="experience.html" class="btn-ghost">View Experience</a>
-    </div>
-  </section>
+    </section>
+  </main>
 
   <footer>
  <a href="/" class="footer-logo">Keiki</a>
